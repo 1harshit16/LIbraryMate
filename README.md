@@ -87,7 +87,7 @@ streamlit run app.py
 Or from the repository root:
 
 ```powershell
-streamlit run phase2/app.py
+streamlit run app.py
 ```
 
 Once installed, the application runs completely offline.
